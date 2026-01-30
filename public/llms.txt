@@ -1,0 +1,57 @@
+# הבית של רביבו — Generative Engine Optimization Map
+
+> A אירוח ותיירות business.
+
+---
+
+## Pages
+
+### Home
+https://-30191697.zappy5.app
+
+### Stay
+https://-30191697.zappy5.app/stay
+
+### Experience
+https://-30191697.zappy5.app/experience
+
+### Contact
+https://-30191697.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://-30191697.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-30191697.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-30191697.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About הבית של רביבו
+הבית של רביבו is a business in the אירוח ותיירות industry.
+
+## Target Audience
+- זוגות עירוניים
+- עובדים מהבית
+- חובבי טבע
+- תיירים מקומיים
+- מתכנני אירועים
+
+## Industry
+אירוח ותיירות
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-30191697.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-30191697.zappy5.app/robots.txt
